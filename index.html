@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Insure landing page</title>
+
+</head>
+<body class="font-sans text-gray-900">
+  <header class="flex items-center justify-between px-6 md:px-24 py-4">
+    <img src="logo.svg">
+
+    <nav class="hidden md:flex items-center gap-8 text-sm uppercase tracking-wide">
+      <a href="#">How we work</a>
+      <a href="#">Blog</a>
+      <a href="#">Account</a>
+      <button class="border-2 border-l-gray-900 px-6 py-2 font-semibold hover:text-white transition">View plans</button>
+    </nav>
+
+    <img class="md:hidden" src="icon-hamburger.svg">
+  </header>
+
+  <section class="bg-[#2d2640] text-white relative">
+    <img class="w-full md:hidden" src="image-intro-mobile.jpg">
+
+    <div class="px-6 py-16 text-center md:text-left md:px-24 md:flex md:items-center md:gap-16">
+
+    <div class="md:w-1/2">
+      <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6">
+        Humanizing<br class="hidden md:block"> your insurance.
+      </h1>
+
+      <p class="text-gray-200 mb-8 max-w-md">
+        Get your life insurance coverage easier and faster. We blend our expertise
+        and technology to help you find the plan that’s right for you.
+      </p>
+
+      <button class="border-2 px-8 py-3 uppercase tracking-wide hover:bg-white hover:text-[#2d2640] transition">
+        View plans
+      </button>
+    </div>
+
+    <img class="hidden md:block md:w-1/2" src="image-intro-desktop.jpg">
+  </div>
+  </section>
+
+  <section class="px-6 py-20 text-center md:text-left md:px-24">
+    <h2 class="text-4xl font-serif font-bold mb-16">We’re different</h2>
+
+    <div class="flex flex-col gap-14 md:flex-row md:gap-10">
+      <div>
+        <img class="mx-auto md:mx-0 mb-6" src="icon-snappy-process.svg">
+        <h3 class="font-serif text-xl font-bold mb-4">Snappy Process</h3>
+        <p class="text-gray-600">Our application process can be completed in minutes, not hours.</p>
+      </div>
+
+      <div>
+        <img class="mx-auto md:mx-0 mb-6" src="icon-affordable-prices.svg">
+        <h3 class="font-serif text-xl font-bold mb-4">Affordable Prices</h3>
+        <p class="text-gray-600">We don’t want you worrying about high monthly costs.</p>
+      </div>
+
+      <div>
+        <img class="mx-auto md:mx-0 mb-6" src="icon-people-first.svg">
+        <h3 class="font-serif text-xl font-bold mb-4">People First</h3>
+        <p>Our plans aren’t full of conditions and clauses to prevent payouts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#2d2640] text-white mx-6 mb-20 p-10 text-center md:mx-24 md:flex md:items-center md:justify-between">
+    <h2 class="text-3xl font-serif font-bold mb-6 md:mb-0">Find out<br> more about how we work</h2>
+    <button class="border-2 px-8 py-3 uppercase tracking-wide hover:bg-white hover:text-[#2d2640] transition">How we work</button>
+  </section>
+
+  <footer class="bg-gray-100 px-6 py-16 md:px-24">
+    <div class="flex flex-col items-center gap-8 md:flex-row md:justify-between">
+      <img src="logo.svg">
+      <div class="flex gap-6">
+        <img src="icon-facebook.svg">
+        <img src="icon-twitter.svg">
+        <img src="icon-pinterest.svg">
+        <img src="icon-instagram.svg">
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 gap-10 mt-16 text-center md:grid-cols-4 md:text-left">
+      <div>
+        <p class="uppercase text-gray-500 mb-4">Our company</p>
+        <ul class="space-y-2 font-semibold">
+          <li>How we work</li>
+          <li>Why Insure?</li>
+          <li>View plans</li>
+          <li>Reviews</li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="uppercase text-gray-500 mb-4">Help me</p>
+        <ul class="space-y-2 font-semibold">
+          <li>FAQ</li>
+          <li>Terms of use</li>
+          <li>Privacy policy</li>
+          <li>Cookies</li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="uppercase text-gray-500 mb-4">Contact</p>
+        <ul class="space-y-2 font-semibold">
+          <li>Sales</li>
+          <li>Support</li>
+          <li>Live chat</li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="uppercase text-gray-500 mb-4">Others</p>
+        <ul class="space-y-2 font-semibold">
+          <li>Careers</li>
+          <li>Press</li>
+          <li>Licenses</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
